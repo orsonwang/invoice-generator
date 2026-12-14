@@ -2,7 +2,7 @@
 *.pdf
 test-output.html
 invoice-go.html
-CLAUDE.md
+AGENTS.md
 invoice-generator
 build/
 release/
